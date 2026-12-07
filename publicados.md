@@ -9,4 +9,4 @@ Uma linha por item publicado. A rotina diária lê este arquivo para não public
 | 2026-12-06 17:45 | 2026-12/semana-1/carrossel1 | carrossel (8 imagens) | 18145362931612969 | — (link ainda não disponível no Windsor) |
 
 ## Avisos
-- fila_vazia_avisada: não
+- fila_vazia_avisada: sim

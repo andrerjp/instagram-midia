@@ -8,7 +8,8 @@ Uma linha por item publicado. A rotina diária lê este arquivo para não public
 | 2026-12-05 19:02 | 2026-12/semana-1/stories-0712 | stories (3 vídeos) | 18124393414949874, 18212122255325817, 17958509886276480 | — |
 | 2026-12-06 17:45 | 2026-12/semana-1/carrossel1 | carrossel (8 imagens) | 18145362931612969 | https://www.instagram.com/p/Dgnvls7iCLf/ |
 | 2026-12-07 19:29 | geradas/2026-12-07-isaias9-6 (branch controle, arte criada pelo Claude) | imagem | 17917439478580984 | https://www.instagram.com/p/DgqgShJDi_I/ |
-| 2026-12-08 17:45 | geradas/2026-12-08-joao1-5 (branch controle, arte criada pelo Claude) | imagem | 18107904467416005 | — (link ainda não disponível no Windsor) |
+| 2026-12-08 17:45 | geradas/2026-12-08-joao1-5 (branch controle, arte criada pelo Claude) | imagem | 18107904467416005 | https://www.instagram.com/p/Dgs5JeQDeQA/ |
+| 2026-12-09 17:45 | geradas/2026-12-09-romanos15-13 (branch controle, arte criada pelo Claude) | imagem | 18069476792519578 | — (link ainda não disponível no Windsor) |
 
 ## Avisos
 - fila_vazia_avisada: não

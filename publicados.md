@@ -13,7 +13,8 @@ Uma linha por item publicado. A rotina diária lê este arquivo para não public
 | 2026-12-10 17:45 | geradas/2026-12-10-lucas2-14 (branch controle, arte criada pelo Claude) | imagem | 18018040016763124 | https://www.instagram.com/p/DgyCt2Ijva5/ |
 | 2026-12-11 17:45 | geradas/2026-12-11-joao3-16 (branch controle, arte criada pelo Claude) | imagem | 18012084248786117 | https://www.instagram.com/p/Dg0ngHlDqTk/ |
 | 2026-12-12 17:45 | geradas/2026-12-12-salmo46-1 (branch controle, arte criada pelo Claude) | imagem | 18119886962145421 | https://www.instagram.com/p/Dg3MMA_CLzK/ |
-| 2026-12-13 17:44 | geradas/2026-12-13-lucas2-10-11 (branch controle, arte criada pelo Claude) | imagem | 17968084761248137 | — (link ainda não disponível no Windsor) |
+| 2026-12-13 17:44 | geradas/2026-12-13-lucas2-10-11 (branch controle, arte criada pelo Claude) | imagem | 17968084761248137 | https://www.instagram.com/p/Dg5xArBDHlU/ |
+| 2026-12-14 17:46 | geradas/2026-12-14-isaias41-10 (branch controle, arte criada pelo Claude) | imagem | 18159806515533938 | — (link ainda não disponível no Windsor) |
 
 ## Avisos
 - fila_vazia_avisada: não
